@@ -1,0 +1,23 @@
+<mvc:View controllerName="com.sap.zproj4.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Input id="inp1" placeholder="Enter number" width="30%" liveChange="onChange"></Input>
+    <Button id="btn1" text="Submit" press="onButtonPress"/>
+    
+    <VBox id="Vbox">
+    	    <Image id="Image" src="../images/download.jpg" width="200px" height="200px" />	
+
+    </VBox>
+    <l:VerticalLayout id="VL1">
+    <l:content>
+    <RadioButton id="RB1" groupName="GroupA" selected="{/enabled}" text="Change"/>
+    <RadioButton id="RB2" groupName="GroupA" text="display"/>
+    <Input id="id1" enabled="{/enabled}" value="{/name}" valueLiveUpdate="true"/>
+    <Text id="Tx1" text="{/name}"/>
+    </l:content>
+    </l:VerticalLayout>
+
+    </Page>
+</mvc:View>
